@@ -1,0 +1,4 @@
+email,password,brand,role
+admin@monkfish.in,admin,ALL,admin
+xyz@monkfish.in,1234,Urban Platter,user
+abc@monkfish.in,1234,Basic Ayurveda,user
